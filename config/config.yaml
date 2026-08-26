@@ -41,7 +41,7 @@ app:
 # ===============================================================
 schedule:
   enabled: true                         # 是否启用调度系统
-  preset: "morning_evening"             # 预设模板名称（见上方说明）
+  preset: "custom"                      # 预设模板名称（见上方说明）
 
 
 # ===============================================================
@@ -110,6 +110,14 @@ rss:
     - id: "yahoo-finance"
       name: "雅虎财经"
       url: "https://finance.yahoo.com/news/rssindex"
+
+    - id: "reddit-programming"
+      name: "Reddit r/programming"
+      url: "https://www.reddit.com/r/programming/.rss"
+
+    - id: "reddit-worldnews"
+      name: "Reddit r/worldnews"
+      url: "https://www.reddit.com/r/worldnews/.rss"
 
     # 自定义源示例
     # - id: "custom-feed"
